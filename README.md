@@ -1,4 +1,4 @@
-# FastAPI Görev Yönetimi API
+# FastAPI Görev Yöneticisi API
 
 FastAPI, SQLAlchemy ve Pydantic ile geliştirilmiş, SQLite kullanan görev yönetimi REST API'si. Kullanıcı kaydı ve JWT ile giriş yapılır; görev uç noktaları giriş gerektirir.
 
